@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Central de Operações</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<section id="login" class="login hidden">
+  <form id="loginForm" class="login-card" autocomplete="on">
+    <h1>Central de Operações</h1>
+    <p class="muted">Acesso restrito à equipe</p>
+    <label>Usuário<input name="username" autocomplete="username" required autofocus></label>
+    <label>Senha<input name="password" type="password" autocomplete="current-password" required></label>
+    <div id="loginErr" class="err"></div>
+    <button class="btn primary" type="submit">Entrar</button>
+  </form>
+</section>
+
+<div id="app" class="app hidden">
+  <aside class="side">
+    <div class="brand">Central de Operações</div>
+    <nav id="menu"></nav>
+    <div class="me">
+      <div><strong id="meName"></strong><div class="muted small" id="meRole"></div></div>
+      <div class="me-actions"><button class="btn small" id="btnPwd">Senha</button><button class="btn small" id="btnOut">Sair</button></div>
+    </div>
+  </aside>
+  <main id="main" class="main"></main>
+</div>
+
+<div id="modalRoot"></div>
+<div id="toasts"></div>
+<script src="/app.js"></script>
+</body>
+</html>
